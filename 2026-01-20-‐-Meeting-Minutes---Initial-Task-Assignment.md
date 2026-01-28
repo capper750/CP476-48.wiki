@@ -7,11 +7,11 @@
 
 - The team divided project milestone 01 tasks as followed:
 
-> -Project Proposal ** - Andrew**
+> -Project Proposal **- Andrew**
 
-> -Requirements **- Andrew**
+> -Requirements **-Andrew**
 
-> -Wireframes** - Justin**
+> -Wireframes **-Justin**
 
 > -Data Planning **- Justin**
 
