@@ -1,0 +1,1 @@
+Log of any challenges encountered and how they were addressed
