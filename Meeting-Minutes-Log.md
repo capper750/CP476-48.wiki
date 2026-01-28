@@ -1,0 +1,1 @@
+This is where we will keep a log of all meeting minutes 
