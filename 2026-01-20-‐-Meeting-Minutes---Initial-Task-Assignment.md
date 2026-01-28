@@ -5,13 +5,13 @@
 - Team decided to select a personal expense tracker as our project application which will focus on helping students/young professionals categorize spending and visualize budget adherence 
 
 - The team divided project milestone 01 tasks as followed:
-_> 1. Project Proposal  - Andrew_
-_> 2. Requirements - Andrew_
-_> 3. Wireframes - Justin_
-_> 4. Data Planning - Justin_
-_> 5. Team Plan - Erika_
-_> 6. GitHub Setup - Erika_
-_> 7.Activity Blog / Wiki - Erika_
+> _1.Project Proposal  - Andrew_
+> _2.Requirements - Andrew_
+> _3.Wireframes - Justin_
+> _4.Data Planning - Justin_
+> _5.Team Plan - Erika_
+> _6.GitHub Setup - Erika_
+> _7.Activity Blog / Wiki - Erika_
 
 - The team also discussed logistics around meeting cadence 
 > - An imessage group chat has been established for real-time communication and quick updates 
